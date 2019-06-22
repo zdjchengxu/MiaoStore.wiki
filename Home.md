@@ -10,4 +10,4 @@
         * gson-2.8.0 json解析\
         * okhttp:3.12.1 在项目中自己封装了一个OkHttpUtil\
         * com.github.hackware1993:MagicIndicator:1.5.0\
-        * com.jph.takephoto:takephoto_library:4.0.3\
+        * com.jph.takephoto:takephoto_library:4.0.3
